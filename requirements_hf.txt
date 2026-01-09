@@ -1,0 +1,9 @@
+gradio>=4.0.0
+torch>=2.0.0
+diffusers>=0.25.0
+transformers>=4.36.0
+pillow>=10.0.0
+numpy>=1.24.0
+accelerate>=0.25.0
+protobuf
+sentencepiece
