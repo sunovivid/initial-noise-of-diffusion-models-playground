@@ -4,13 +4,13 @@
 
 ## ✨ See It In Action
 
-### Reinitialize: Replace a region with new noise
+### 🔄 Reinitialize: Replace a region with new noise
 
-https://github.com/user-attachments/assets/reinit.mov
+https://github.com/user-attachments/assets/9babf572-0b99-41ef-a95e-6551779ed62d
 
-### Move: Drag noise patterns around the canvas
+### ↔️ Move: Drag noise patterns around the canvas
 
-https://github.com/user-attachments/assets/move.mov
+https://github.com/user-attachments/assets/ccc3f7a2-f264-4bf7-88d5-00ddd3cbafa3
 
 ---
 
@@ -102,6 +102,14 @@ It's like having a "seed editor" but with spatial control.
 Models download automatically from Hugging Face on first run.
 
 ---
+
+## 🤝 Want to Contribute?
+
+Pull requests are welcome! Feel free to:
+- Add support for new models
+- Improve the UI/UX
+- Fix bugs or optimize performance
+- Add new noise manipulation features
 
 ## 📄 License
 
